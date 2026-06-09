@@ -1,5 +1,6 @@
 @props([
-    'variant' => 'primary'
+    'variant' => 'primary',
+    'href' => null
 ])
 
 @php
@@ -12,18 +13,21 @@ $class = match($variant){
 
 @endphp
 
-<button class="{{ $class }}">
-    {{ $slot }}
-</button>
+@if($href)
 
-<x-button>
-    Simpan
-</x-button>
+    <a href="{{ $href }}"
+       class="{{ $class }}">
 
-<x-button variant="secondary">
-    Edit
-</x-button>
+        {{ $slot }}
 
-<x-button variant="outline">
-    Detail
-</x-button>
+    </a>
+
+@else
+
+    <button class="{{ $class }}">
+
+        {{ $slot }}
+
+    </button>
+
+@endif

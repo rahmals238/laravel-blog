@@ -36,4 +36,10 @@
 
 </form>
 
+<x-breadcrumb
+    :items="[
+        ['label' => 'StudyZone', 'url' => '/']
+    ]"
+/>
+
 @endsection

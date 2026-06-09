@@ -1,16 +1,15 @@
-<!-- An unexamined life is not worth living. - Socrates -->
 @props([
     'type' => 'success'
 ])
 
-<div class="alert alert-{{ $type }}">
+<div class="alert alert-{{ $type }} alert-dismissible fade show"
+     role="alert">
+
     {{ $slot }}
+
+    <button type="button"
+            class="btn-close"
+            data-bs-dismiss="alert">
+    </button>
+
 </div>
-
-<x-alert type="success">
-    Data berhasil disimpan!
-</x-alert>
-
-<x-alert type="danger">
-    Terjadi kesalahan!
-</x-alert>

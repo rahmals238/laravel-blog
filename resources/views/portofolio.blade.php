@@ -27,5 +27,10 @@
 @endforeach
 
 </div>
+<x-breadcrumb
+    :items="[
+        ['label' => 'StudyZone', 'url' => '/']
+    ]"
+/>
 
 @endsection

@@ -2,6 +2,25 @@
 
 @section('content')
 
+{{-- Alert Components --}}
+
+<x-alert type="success">
+    Selamat datang di StudyZone 🎓
+</x-alert>
+
+<x-alert type="danger">
+    Pendaftaran kelas premium sedang ditutup sementara.
+</x-alert>
+
+<x-alert type="warning">
+    Jangan lupa menyelesaikan tugas sebelum deadline.
+</x-alert>
+
+<x-alert type="info">
+    Update terbaru: fitur kelas online sudah tersedia.
+</x-alert>
+
+
 <div class="hero">
 
     <h1>
@@ -12,58 +31,99 @@
         Platform pendidikan modern untuk masa depan yang lebih cerah
     </p>
 
+    {{-- Badge Component --}}
+    <div class="mt-3">
+
+        <x-badge color="primary">
+            Education
+        </x-badge>
+
+        <x-badge color="success">
+            Online Course
+        </x-badge>
+
+        <x-badge color="warning">
+            Sertifikat
+        </x-badge>
+
+    </div>
+
 </div>
 
 <div class="row mt-3 g-4">
 
     <div class="col-md-4">
 
-        <div class="custom-card p-4">
+        <x-card>
 
-            <h4>
+            <x-slot name="title">
                 Kursus Online
-            </h4>
+            </x-slot>
 
-            <p>
-                Belajar kapan saja dan dimana saja dengan sistem
-                online modern.
-            </p>
+            Belajar kapan saja dan dimana saja dengan sistem
+            online modern.
 
-        </div>
+            <x-slot name="footer">
+
+                <x-button href="/blog">
+                    Mulai Belajar
+                </x-button>
+
+            </x-slot>
+
+        </x-card>
 
     </div>
 
     <div class="col-md-4">
 
-        <div class="custom-card p-4">
+        <x-card>
 
-            <h4>
+            <x-slot name="title">
                 Mentor Profesional
-            </h4>
+            </x-slot>
 
-            <p>
-                Dibimbing mentor berpengalaman dan profesional
-                di bidang teknologi.
-            </p>
+            Dibimbing mentor berpengalaman dan profesional
+            di bidang teknologi.
 
-        </div>
+           <x-slot name="footer">
+                <x-button
+                    variant="secondary"
+                    href="/tentang">
+
+                    Lihat Mentor
+
+                </x-button>
+            </x-slot>
+
+        </x-card>
 
     </div>
 
     <div class="col-md-4">
 
-        <div class="custom-card p-4">
+        <x-card>
 
-            <h4>
+            <x-slot name="title">
                 Sertifikat Resmi
-            </h4>
+            </x-slot>
 
-            <p>
-                Dapatkan sertifikat resmi setelah menyelesaikan
-                pembelajaran.
-            </p>
+            Dapatkan sertifikat resmi setelah menyelesaikan
+            pembelajaran.
 
-        </div>
+            <x-slot name="footer">
+
+                <x-button
+                    variant="outline"
+                    href="/portofolio">
+
+                    Detail
+
+                </x-button>
+
+            </x-slot>
+
+        </x-card>
 
     </div>
 

@@ -2,7 +2,7 @@
     'items' => []
 ])
 
-<nav>
+<nav class="mb-4">
 
     <ol class="breadcrumb">
 
@@ -21,10 +21,3 @@
     </ol>
 
 </nav>
-
-<x-breadcrumb
-    :items="[
-        ['label' => 'Home', 'url' => '/'],
-        ['label' => 'Blog', 'url' => '/blog']
-    ]"
-/>

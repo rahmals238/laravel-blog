@@ -25,8 +25,57 @@ Route::get('/tentang', function () {
             'foto' => 'https://cdn.pixabay.com/photo/2024/11/22/13/20/man-9216455_1280.jpg'
         ],
     ];
+    
+    $mentor = [
 
-    return view('tentang', compact('tim'));
+        [
+            'nama' => 'Ahmad Fauzan',
+            'bidang' => 'Frontend Development'
+        ],
+
+        [
+            'nama' => 'Nabila Putri',
+            'bidang' => 'UI/UX Design'
+        ],
+
+        [
+            'nama' => 'Kevin Pratama',
+            'bidang' => 'Backend Development'
+        ],
+
+        [
+            'nama' => 'Dinda Maharani',
+            'bidang' => 'Mobile App Development'
+        ],
+
+        [
+            'nama' => 'Rafi Akbar',
+            'bidang' => 'Cyber Security'
+        ],
+
+        [
+            'nama' => 'Citra Lestari',
+            'bidang' => 'Machine Learning'
+        ],
+
+        [
+            'nama' => 'Fikri Ramadhan',
+            'bidang' => 'Cloud Computing'
+        ],
+
+        [
+            'nama' => 'Aulia Rahman',
+            'bidang' => 'Fullstack Development'
+        ],
+
+        [
+            'nama' => 'Vania Oktavia',
+            'bidang' => 'Data Science'
+        ],
+
+    ];
+
+    return view('tentang', compact('tim', 'mentor'));
 });
 
 Route::get('/portofolio', function () {

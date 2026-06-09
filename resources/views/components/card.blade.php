@@ -1,29 +1,20 @@
-<div class="card shadow mb-4">
+<div class="custom-card p-4">
 
-    <div class="card-header">
+    {{-- Title --}}
+    <h4>
         {{ $title }}
-    </div>
+    </h4>
 
-    <div class="card-body">
+    {{-- Body --}}
+    <p>
         {{ $slot }}
-    </div>
+    </p>
 
-    <div class="card-footer">
+    {{-- Footer --}}
+    <div class="mt-3">
+
         {{ $footer }}
+
     </div>
 
 </div>
-
-<x-card>
-
-    <x-slot name="title">
-        Card Title
-    </x-slot>
-
-    Isi body card disini.
-
-    <x-slot name="footer">
-        Footer Card
-    </x-slot>
-
-</x-card>
